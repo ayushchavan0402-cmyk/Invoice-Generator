@@ -1,0 +1,11 @@
+{
+  "name": "zixinvoice-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev-mvp.mjs",
+    "dev:backend": "npm --prefix backend run dev:mvp",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test && npm --prefix frontend test"
+  }
+}

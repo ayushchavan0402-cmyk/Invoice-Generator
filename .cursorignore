@@ -1,0 +1,18 @@
+# Mirror .gitignore for AI indexing exclusions
+node_modules/
+dist/
+build/
+.next/
+out/
+.env
+.env.*
+!.env.example
+coverage/
+playwright-report/
+test-results/
+logs/
+*.log
+*.pem
+*.key
+*.crt
+*.p12
